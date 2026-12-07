@@ -1,0 +1,44 @@
+{
+  "parakeet": {
+    "original_resampled.wav": 0.0,
+    "original_resampled_vad.wav": 0.02702702702702703,
+    "synth_frames-200_P-32_pitch-025.wav": 0.0,
+    "synth_frames-100_P-32_pitch-025.wav": 0.0,
+    "synth_frames-400_P-32_pitch-025.wav": 0.10810810810810811,
+    "synth_frames-800_P-32_pitch-025.wav": 0.21621621621621623,
+    "synth_frames-200_P-08_pitch-025.wav": 0.21621621621621623,
+    "synth_frames-200_P-16_pitch-025.wav": 0.08108108108108109,
+    "synth_frames-200_P-64_pitch-025.wav": 0.0,
+    "synth_frames-200_P-32_pitch-005.wav": 0.13513513513513514,
+    "synth_frames-200_P-32_pitch-050.wav": 0.05405405405405406,
+    "synth_frames-200_P-32_pitch-100.wav": 0.08108108108108109
+  },
+  "whisper-small": {
+    "original_resampled.wav": 0.05405405405405406,
+    "original_resampled_vad.wav": 0.13513513513513514,
+    "synth_frames-200_P-32_pitch-025.wav": 0.10810810810810811,
+    "synth_frames-100_P-32_pitch-025.wav": 0.16216216216216217,
+    "synth_frames-400_P-32_pitch-025.wav": 0.13513513513513514,
+    "synth_frames-800_P-32_pitch-025.wav": 0.43243243243243246,
+    "synth_frames-200_P-08_pitch-025.wav": 0.21621621621621623,
+    "synth_frames-200_P-16_pitch-025.wav": 0.16216216216216217,
+    "synth_frames-200_P-64_pitch-025.wav": 0.02702702702702703,
+    "synth_frames-200_P-32_pitch-005.wav": 0.2702702702702703,
+    "synth_frames-200_P-32_pitch-050.wav": 0.16216216216216217,
+    "synth_frames-200_P-32_pitch-100.wav": 0.1891891891891892
+  },
+  "whisper-large-v3-turbo": {
+    "original_resampled.wav": 0.0,
+    "original_resampled_vad.wav": 0.0,
+    "synth_frames-200_P-32_pitch-025.wav": 0.0,
+    "synth_frames-100_P-32_pitch-025.wav": 0.0,
+    "synth_frames-400_P-32_pitch-025.wav": 0.0,
+    "synth_frames-800_P-32_pitch-025.wav": 0.08108108108108109,
+    "synth_frames-200_P-08_pitch-025.wav": 0.08108108108108109,
+    "synth_frames-200_P-16_pitch-025.wav": 0.0,
+    "synth_frames-200_P-64_pitch-025.wav": 0.0,
+    "synth_frames-200_P-32_pitch-005.wav": 0.02702702702702703,
+    "synth_frames-200_P-32_pitch-050.wav": 0.0,
+    "synth_frames-200_P-32_pitch-100.wav": 0.02702702702702703
+  }
+}

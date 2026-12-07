@@ -1,0 +1,14 @@
+# Ambiente de métricas, figuras e slides: scripts 03, 06, 07, 08, 09, 10 (venv separado).
+numpy==2.5.5
+scipy==1.18.1
+librosa==1.0.1
+soundfile==0.14.0
+pandas==3.1.2
+matplotlib==3.11.2
+pesq==0.0.4
+pystoi==0.4.1
+jiwer==4.0.0
+onnxruntime==1.32.0
+faster-whisper==1.2.1
+python-pptx==1.0.2
+pymupdf==2.2

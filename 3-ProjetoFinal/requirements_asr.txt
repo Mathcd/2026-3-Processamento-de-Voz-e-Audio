@@ -1,0 +1,11 @@
+# Ambiente de síntese/ASR/VAD (o .venv da raiz do repositório): scripts 01, 02, 04, 05.
+# GPU opcional (testado com CUDA 13 / RTX 3050 4 GB).
+numpy==2.5.4
+scipy==1.18.1
+librosa==1.0.0
+soundfile==0.14.0
+matplotlib==3.11.2
+torch==2.15.0
+transformers==5.25.1
+nemo_toolkit[asr]==3.0.0
+silero-vad==6.3

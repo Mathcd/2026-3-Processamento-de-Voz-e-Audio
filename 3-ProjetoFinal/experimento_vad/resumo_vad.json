@@ -1,0 +1,45 @@
+{
+  "defasagem_s": -0.6815,
+  "concordancia_vs_silero_celular": {
+    "celular_hibrido": {
+      "acuracia": 0.8167570825798673,
+      "precisao": 0.9841954022988506,
+      "revocacao": 0.7004089979550102,
+      "falsos_positivos": 11,
+      "falsos_negativos": 293
+    },
+    "celular_silero": {
+      "acuracia": 1.0,
+      "precisao": 1.0,
+      "revocacao": 1.0,
+      "falsos_positivos": 0,
+      "falsos_negativos": 0
+    },
+    "laboratorio_hibrido": {
+      "acuracia": 0.6329113924050633,
+      "precisao": 0.6275051831375259,
+      "revocacao": 0.9284253578732107,
+      "falsos_positivos": 539,
+      "falsos_negativos": 70
+    },
+    "laboratorio_silero": {
+      "acuracia": 0.9770946353224834,
+      "precisao": 0.9795918367346939,
+      "revocacao": 0.9815950920245399,
+      "falsos_positivos": 20,
+      "falsos_negativos": 18
+    }
+  },
+  "arquivos": {
+    "celular_original": "celular_original.wav",
+    "laboratorio_original": "laboratorio_original.wav",
+    "celular_hibrido_vad": "celular_hibrido_vad.wav",
+    "celular_hibrido_sintese": "celular_hibrido_sintese.wav",
+    "celular_silero_vad": "celular_silero_vad.wav",
+    "celular_silero_sintese": "celular_silero_sintese.wav",
+    "laboratorio_hibrido_vad": "laboratorio_hibrido_vad.wav",
+    "laboratorio_hibrido_sintese": "laboratorio_hibrido_sintese.wav",
+    "laboratorio_silero_vad": "laboratorio_silero_vad.wav",
+    "laboratorio_silero_sintese": "laboratorio_silero_sintese.wav"
+  }
+}

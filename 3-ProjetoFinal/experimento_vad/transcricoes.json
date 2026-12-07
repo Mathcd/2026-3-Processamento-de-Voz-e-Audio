@@ -1,0 +1,38 @@
+{
+  "parakeet": {
+    "celular_original": "O lance está no ar. É só você gritar. Bem alto, alto. Mas se prepare, prepare, porque nada no mundo é de graça. Você pode até ter medo. Mas ande, caminhe. E só não pare, não pare.",
+    "laboratorio_original": "O lance está no ar. É só você gritar. Bem alto, alto. Mas se prepare, prepare, porque nada no mundo é de graça. Você pode até ter medo. Mas ande, caminhe. E só não pare, não pare.",
+    "celular_hibrido_vad": "O lance está no ar. É só você gritar. Bem alto. Alto. Mas se prepare. Prepare. Porque nada no mundo é de graça. Você pode até ter medo. Mas ande, caminhe. E só não pare, não pare.",
+    "celular_hibrido_sintese": "O lance está no ar. É só você gritar. Em alto, alto. Mas se prepare, prepare. Porque nada no mundo é de graça. Você pode até ter medo. Mas ande, caminhe. E só não pare, não pare.",
+    "celular_silero_vad": "O lance está no ar. É só você gritar. Bem alto, alto. Mas se prepare, prepare, porque nada no mundo é de graça. Você pode até ter medo. Mas ande, caminhe. E só não pare, não pare.",
+    "celular_silero_sintese": "O lance está no ar. É só você gritar. Em alto, alto. Mas se prepare, prepare, porque nada no mundo é de graça. Você pode até ter medo. Mas ande, caminhe. E só não pare, não pare.",
+    "laboratorio_hibrido_vad": "O lance está no ar. É só você gritar. Bem alto, alto. Mas se prepare, prepare, porque nada no mundo é de graça. Você pode até ter medo. Mas ande, caminhe. E só não pare, não pare.",
+    "laboratorio_hibrido_sintese": "O lance está no ar. É só você gritar. Bem alto, alto. Mas se prepare, prepare. Porque nada no mundo é de graça. Você pode até ter medo. Mas ande, caminhe. E só não pare, não pare.",
+    "laboratorio_silero_vad": "O lance está no ar. É só você gritar. Bem alto, alto. Mas se prepare, prepare, porque nada no mundo é de graça. Você pode até ter medo. Mas ande, caminhe. E só não pare, não pare.",
+    "laboratorio_silero_sintese": "O lance está no ar. É só você gritar. Bem alto, alto. Mas se prepare, prepare, porque nada no mundo é de graça. Você pode até ter medo. Mas ande, caminhe. E só não pare, não pare."
+  },
+  "whisper-large-v3-turbo": {
+    "celular_original": "O lance está no ar. É só você gritar. Bem alto, alto. Mas se prepare, prepare. Porque nada no mundo é de graça. Você pode até ter medo. Mas ande, caminhe. E só não pare, não pare.",
+    "laboratorio_original": "O lance está no ar. É só você gritar. Bem alto, alto. Mas se prepare, prepare. Porque nada no mundo é de graça. Você pode até ter medo. Mas ande, caminhe. E só não pare, não pare.",
+    "celular_hibrido_vad": "O lance está no ar, é só você gritar, bem alto, alto, mas se prepare, prepare, porque nada no mundo é de graça, você pode até ter medo, mas ande, caminhe, e só não pare, não pare.",
+    "celular_hibrido_sintese": "O lance está no ar, é só você gritar, bem alto, alto, mas se prepare, prepare, porque nada no mundo é de graça, você pode até ter medo, mas ande, caminhe, e só não pare, não pare.",
+    "celular_silero_vad": "O lance está no ar. É só você gritar. Bem alto, alto. Mas se prepare, prepare. Porque nada no mundo é de graça. Você pode até ter medo. Mas ande, caminhe. E só não pare, não pare.",
+    "celular_silero_sintese": "O lance está no ar, é só você gritar, bem alto, alto, mas se prepare, prepare, porque nada no mundo é de graça, você pode até ter medo, mas ande, caminhe, e só não pare, não pare.",
+    "laboratorio_hibrido_vad": "O lance está no ar. É só você gritar. Bem alto. Alto. Mas se prepare. Prepare. Porque nada no mundo é de graça. Você pode até ter medo. Mas ande. Caminhe. E só não pare. Não pare.",
+    "laboratorio_hibrido_sintese": "O lance está no ar É só você gritar Bem alto, alto Mas se prepare, prepare Porque nada no mundo é de graça Você pode até ter medo Mas ande, caminhe E só não pare, não pare",
+    "laboratorio_silero_vad": "O lance está no ar. É só você gritar. Bem alto. Alto. Mas se prepare. Prepare. Porque nada no mundo é de graça. Você pode até ter medo. Mas ande. Caminhe. E só não pare. Não pare.",
+    "laboratorio_silero_sintese": "O lance está no ar, é só você gritar, bem alto, alto, mas se prepare, prepare, porque nada no mundo é de graça, você pode até ter medo, mas ande, caminhe, e só não pare, não pare."
+  },
+  "whisper-small": {
+    "celular_original": "O lance está no ar, é só você gritar, bem alto, alto, mas se prepare, prepare, porque nada no mundo é de graça, você pode até ter medo, mas antes, caminhe, e só não pare, não pare.",
+    "laboratorio_original": "o lance está no ar é só você gritar bem alto alto mas se prepare prepare porque nada no mundo é de graça você pode até ter medo mas antes caminha e só não pare não pare",
+    "celular_hibrido_vad": "O lance está no ar. É só você gritar. Vem alto, alto. Mas se prepare, prepare. Porque nada no mundo é de graça. Você pode até ter medo. Mas antes, caminhe. Isso não pare, não pare.",
+    "celular_hibrido_sintese": "O lance está no ar, é só você gritar, tem alto, alto, mas se prepare, prepare, porque nada no mundo é de graça, você pode até ter medo, mas antes, caminhe, isso não pare, não pare.",
+    "celular_silero_vad": "O lance está no ar. É só você gritar. Bem alto, alto. Mas se prepare, prepare. Porque nada no mundo é de graça. Você pode até ter medo. Mas antes, caminhe. Isso não pare, não pare.",
+    "celular_silero_sintese": "O lance está no ar, é só você gritar, bem alto, alto, mas se prepare, prepare, porque nada no mundo é de graça, você pode até ter medo. Mas antes, caminha, isso não pare, não pare.",
+    "laboratorio_hibrido_vad": "O lance está no ar. É só você gritar. Bem alto, alto. Mas se prepare, prepare. Porque nada no mundo é de graça. Você pode até ter medo. Mas antes, caminhe. Isso não pare, não pare.",
+    "laboratorio_hibrido_sintese": "O lance está no ar. É só você gritar. Vem alto, alto. Mas se prepare, prepare. Porque nada no mundo é de graça. Você pode até ter medo. Mas antes, caminhe. Isso não pare, não pare.",
+    "laboratorio_silero_vad": "O lance está no ar. É só você gritar. Bem alto, alto. Mas se prepare, prepare. Porque nada no mundo é de graça. Você pode até ter medo. Mas antes, caminhe. Isso não pare, não pare.",
+    "laboratorio_silero_sintese": "O lance está no ar. É só você gritar. Tem alto, alto. Mas se prepare, prepare. Porque nada no mundo é de graça. Você pode até ter medo. Mas antes, caminhe. Isso não pare, não pare."
+  }
+}

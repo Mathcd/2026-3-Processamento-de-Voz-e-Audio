@@ -1,0 +1,62 @@
+[
+  {
+    "arquivo": "celular_original",
+    "pesq_nb": 4.548638343811035,
+    "stoi": 0.9999999999999994,
+    "estoi": 1.0
+  },
+  {
+    "arquivo": "laboratorio_original",
+    "pesq_nb": 3.2235541343688965,
+    "stoi": 0.8945787002872825,
+    "estoi": 0.7521938560793838
+  },
+  {
+    "arquivo": "celular_hibrido_vad",
+    "pesq_nb": 2.3824033737182617,
+    "stoi": 0.8389682578033331,
+    "estoi": 0.6897335667141274
+  },
+  {
+    "arquivo": "celular_hibrido_sintese",
+    "pesq_nb": 1.6650397777557373,
+    "stoi": 0.7016944810265373,
+    "estoi": 0.4679248357362197
+  },
+  {
+    "arquivo": "celular_silero_vad",
+    "pesq_nb": 3.431532621383667,
+    "stoi": 0.8541805349511679,
+    "estoi": 0.7871478444528018
+  },
+  {
+    "arquivo": "celular_silero_sintese",
+    "pesq_nb": 1.9042212963104248,
+    "stoi": 0.7026529868106669,
+    "estoi": 0.5339509475928507
+  },
+  {
+    "arquivo": "laboratorio_hibrido_vad",
+    "pesq_nb": 2.54366397857666,
+    "stoi": 0.8677624676877935,
+    "estoi": 0.7200210252387801
+  },
+  {
+    "arquivo": "laboratorio_hibrido_sintese",
+    "pesq_nb": 1.7381045818328857,
+    "stoi": 0.7102740420475738,
+    "estoi": 0.5005854128079555
+  },
+  {
+    "arquivo": "laboratorio_silero_vad",
+    "pesq_nb": 2.4283111095428467,
+    "stoi": 0.8182462617875688,
+    "estoi": 0.6628979389443446
+  },
+  {
+    "arquivo": "laboratorio_silero_sintese",
+    "pesq_nb": 1.6557246446609497,
+    "stoi": 0.6817748647165779,
+    "estoi": 0.46893544411690524
+  }
+]
