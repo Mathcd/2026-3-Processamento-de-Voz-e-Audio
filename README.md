@@ -17,3 +17,11 @@ O site do GitHub pode não renderizar os notebooks maiores. Use os links abaixo 
 | EC7 - Análise do sinal de voz com filtro LPC | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Mathcd/2026-3-Processamento-de-Voz-e-Audio/blob/main/2-ExerciciosComputacionais/MatheusCosta_Aula17_EC7.ipynb) |
 | EC8 - Estimação do pitch com LPC e filtro LTP | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Mathcd/2026-3-Processamento-de-Voz-e-Audio/blob/main/2-ExerciciosComputacionais/MatheusCosta_Aula19_EC8.ipynb) |
 | EC9 - Síntese do sinal de voz com filtro LPC | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Mathcd/2026-3-Processamento-de-Voz-e-Audio/blob/main/2-ExerciciosComputacionais/MatheusCosta_Aula20_EC9.ipynb) |
+
+## Projeto Final
+
+**Tema 3 — Quanto a síntese LPC degrada a voz? Avaliando com métricas objetivas**
+
+Avaliação das sínteses do EC9 com métricas de qualidade e inteligibilidade, com e sem referência (PESQ, DNSMOS, STOI e WER via reconhecimento automático de fala), e comparação entre o VAD híbrido (energia + ZCR) e o Silero VAD em gravações simultâneas com e sem ruído.
+
+- Apresentação (slides): [MatheusCosta_slides_v3.pdf](3-ProjetoFinal/MatheusCosta_slides_v3.pdf)
